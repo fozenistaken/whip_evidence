@@ -25,18 +25,18 @@
 Evidence at crime scenes, real crime scene photos, minigames, labs with a monitor,
 ballistics, gunshot residue, vehicle and weapon traces, an evidence case and case lockers for your MDT.
 
-Version 4.3.0.1 (upstream 4.3.0) · [This fork](https://github.com/fozenistaken/whip_evidence) · [Upstream](https://github.com/LeSiiN/whip_evidence) · Changes: `CHANGELOG.md` · In-game test: `TESTING.md`
+Version 4.3.0.2 (upstream 4.3.0) · [This fork](https://github.com/fozenistaken/whip_evidence) · [Upstream](https://github.com/LeSiiN/whip_evidence) · Changes: `CHANGELOG.md` · In-game test: `TESTING.md`
 
 <img src="docs/scan.webp" width="880" alt="Scan cards over the traces and the camera's crime scene legend">
 
 > [!NOTE]
-> Checked with WHIP's scanner against whip_core 1.6.1. Some of the rebuilt screens have been seen in game; the whole fork has not been tested thoroughly yet.
+> Checked with WHIP's scanner against whip_core 1.6.2. Some of the rebuilt screens have been seen in game; the whole fork has not been tested thoroughly yet.
 
 **Also download** LeSiiN's props, [whip_evidence_assets](https://github.com/LeSiiN/whip_evidence_assets) (Code → Download ZIP), and start it before whip_evidence.
 
 ## Requires
 
-- `whip_core` (1.0+), `oxmysql`
+- `whip_core` (1.6.2+), `oxmysql`
 - [whip_evidence_assets](https://github.com/LeSiiN/whip_evidence_assets) (props, ships with this)
 - `whip_gunny` (shots, weapon prints)
 

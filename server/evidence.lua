@@ -626,14 +626,14 @@ local function laser(source, player, ev)
 
     if placing then
         if ev.laser then return false, L('laser_already') end
-        local ok, why = exports.whip_core:RemoveItem(source, WhipEvidence.Items.laser, 1, nil, 'Laser pointer placed')
+        local ok, why = exports.whip_core:RemoveItem(source, WhipEvidence.Items.laser, 1, false, 'Laser pointer placed')
         if not ok then return false, why end
         ev.laser = player.charId
         exports.whip_core:NotifyPlayer(source, L('laser_placed'), 'success')
     else
         if not ev.laser then return false end
         ev.laser = nil
-        exports.whip_core:AddItem(source, WhipEvidence.Items.laser, 1, nil, 'Laser pointer removed')
+        exports.whip_core:AddItem(source, WhipEvidence.Items.laser, 1, false, 'Laser pointer removed')
         exports.whip_core:NotifyPlayer(source, L('laser_removed'), 'info')
     end
     dirty[ev.id] = true

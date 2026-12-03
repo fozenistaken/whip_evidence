@@ -377,8 +377,8 @@ function WhipEvidence.Cases.upload(source, refs, caseId)
     if not id then return false, who end
     local pockets = pocketEvidence(source)
     local items, seen = {}, {}
-    for _, ref in ipairs(type(refs) == 'table' and refs or { refs }) do
-        ref = tostring(ref)
+    for _, given in ipairs(type(refs) == 'table' and refs or { refs }) do
+        local ref = tostring(given)
         if not seen[ref] then   -- the same ref twice must not upload twice
             seen[ref] = true
             items[#items + 1] = pockets[ref] or { ref = ref }

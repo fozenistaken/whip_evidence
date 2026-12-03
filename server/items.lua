@@ -14,12 +14,12 @@ end
 
 function WhipEvidence.useEmptyBag(source)
     if not Config.NeedEmptyBag then return true end
-    return exports.whip_core:RemoveItem(source, I.empty, 1, nil, 'Evidence bagged') == true
+    return exports.whip_core:RemoveItem(source, I.empty, 1, false, 'Evidence bagged') == true
 end
 
 -- A bag could not be given after all: the empty one goes back
 function WhipEvidence.returnEmptyBag(source)
-    if Config.NeedEmptyBag then exports.whip_core:AddItem(source, I.empty, 1, nil, 'Evidence bag returned') end
+    if Config.NeedEmptyBag then exports.whip_core:AddItem(source, I.empty, 1, false, 'Evidence bag returned') end
 end
 
 -- Chain of custody: "11/16 14:02 Collected · Sgt | Smith → 11/16 14:20 In lab: Police Lab · ..."

@@ -117,7 +117,7 @@ local function giveKit(source)
     }
     local n = 0
     for _, it in ipairs(list) do
-        if exports.whip_core:GetItemDef(it[1]) and exports.whip_core:AddItem(source, it[1], it[2], nil, 'Forensics test kit') then n = n + 1 end
+        if exports.whip_core:GetItemDef(it[1]) and exports.whip_core:AddItem(source, it[1], it[2], false, 'Forensics test kit') then n = n + 1 end
     end
     return n
 end
