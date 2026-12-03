@@ -1,15 +1,38 @@
-# whip_evidence
+<p align="center">
+  <a href="https://purefx.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/purefx-whip-dark.svg">
+      <img alt="PureFX, works with WHIP" src="docs/brand/purefx-whip-light.svg" width="420">
+    </picture>
+  </a>
+</p>
 
-> **[pure-whip-police](https://github.com/fozenistaken/pure-whip-police) fork by [PureFX](https://purefx.dev).** LeSiiN's release with its screens rebuilt from the police job's UI kit: post-mortem, case locker, crime scene photo, minigames, lab monitor and the scan cards (`html/pure-*.js` and `html/pure-*.css`, fonts in `html/fonts/`, OFL). Without pure-whip-police running, upstream's screens show. Upstream files only gained a few `<link>` and `<script>` lines and the palette in their colour constants, so a new upstream release rebases cleanly (see `PURE.md`). Config: `PoliceJobs = { 'lspd', 'bcso' }`, `ApiResources = { 'pure-whip-police' }`, rank levels fitted to the police ranks, and a `GetTraits` export. The post-mortem body figure (`html/img/pure-body.webp`) and the item pictures (`html/img/items/`) are generated with Gemini.
+<h3 align="center">whip_evidence, PureFX edition</h3>
+<p align="center"><b>Forensics for WHIP, with screens that match pure-whip-police.</b></p>
+
+<p align="center">
+  <a href="https://github.com/fozenistaken/whip_evidence/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-latest-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+  <a href="https://discord.purefx.dev"><img alt="Discord: help and updates" src="https://img.shields.io/badge/Discord-help-ff7aa8?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0b"></a>
+  <a href="https://purefx.dev"><img alt="More scripts: purefx.dev" src="https://img.shields.io/badge/More_scripts-purefx.dev-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+</p>
+
+<p align="center"><sub>Free · GPL-3.0 · Based on <a href="https://github.com/LeSiiN/whip_evidence">whip_evidence</a> by LeSiiN, screens rebuilt by PureFX<br>Not affiliated with <a href="https://whipfx.net">WHIP</a> or WHIPFX; not official.</sub></p>
+
+> **What this fork changes:** the screens rebuilt with the [pure-whip-police](https://github.com/fozenistaken/pure-whip-police) UI kit: post-mortem, case locker, crime scene photo, minigames, lab monitor and the scan cards (`html/pure-*.js` and `html/pure-*.css`, fonts in `html/fonts/`, OFL). Without pure-whip-police running, upstream's screens show. Upstream files only gained a few `<link>` and `<script>` lines and the palette in their colour constants, so a new upstream release rebases cleanly (see `PURE.md`). Config: `PoliceJobs = { 'lspd', 'bcso' }`, `ApiResources = { 'pure-whip-police' }`, rank levels fitted to the police ranks, and a `GetTraits` export. The post-mortem body figure (`html/img/pure-body.webp`) and the item pictures (`html/img/items/`) are generated with Gemini.
 >
 > <img src="docs/items.webp" width="820" alt="Evidence bags and forensic tools">
 
-Forensics for WHIP: evidence at crime scenes, real crime scene photos, minigames, labs with a monitor,
+Evidence at crime scenes, real crime scene photos, minigames, labs with a monitor,
 ballistics, gunshot residue, vehicle and weapon traces, an evidence case and case lockers for your MDT.
 
 Version 4.3.0.1 (upstream 4.3.0) · [This fork](https://github.com/fozenistaken/whip_evidence) · [Upstream](https://github.com/LeSiiN/whip_evidence) · Changes: `CHANGELOG.md` · In-game test: `TESTING.md`
 
 <img src="docs/scan.webp" width="880" alt="Scan cards over the traces and the camera's crime scene legend">
+
+> [!NOTE]
+> Checked with WHIP's scanner against whip_core 1.6.1. Some of the rebuilt screens have been seen in game; the whole fork has not been tested thoroughly yet.
+
+**Also download** LeSiiN's props, [whip_evidence_assets](https://github.com/LeSiiN/whip_evidence_assets) (Code → Download ZIP), and start it before whip_evidence.
 
 ## Requires
 
@@ -377,3 +400,10 @@ exports.whip_core:SkillCheck(source, 'easy', { game = 'whip_evidence.dust' })
 ## License
 
 GPL-3.0, see `LICENSE`. You may use, change and share it; changed versions you share must stay open source under GPL-3.0.
+
+---
+
+<p align="center">
+  <sub>Free, by <a href="https://purefx.dev">PureFX</a>. Made by fozen. More scripts at <a href="https://purefx.dev">purefx.dev</a> · help at <a href="https://discord.purefx.dev">discord.purefx.dev</a></sub><br>
+  <sub>PureFX is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA V are their trademarks.</sub>
+</p>
